@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KWASS App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'kwass-blue': {
+                            '50': '#f0f6ff',
+                            '100': '#e0edff',
+                            '200': '#c8dfff',
+                            '300': '#a6ccff',
+                            '400': '#7eaefc',
+                            '500': '#568eff',
+                            '600': '#366eef',
+                            '700': '#2353d7',
+                            '800': '#2046b0',
+                            '900': '#1f3e8a',
+                            '950': '#182752',
+                        },
+                        'kwass-gold': {
+                            '50': '#fffbeb',
+                            '100': '#fff5cc',
+                            '200': '#ffe999',
+                            '300': '#ffda66',
+                            '400': '#ffc733',
+                            '500': '#fdb813',
+                            '600': '#e49b0a',
+                            '700': '#c07c0a',
+                            '800': '#9c6110',
+                            '900': '#7d4d12',
+                            '950': '#472a05',
+                        },
+                    },
+                },
+            },
+        };
+    </script>
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/recharts/umd/Recharts.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
